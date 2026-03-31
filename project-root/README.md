@@ -84,7 +84,7 @@ pip install -r requirements.txt
 ### 3.2 Download spaCy model (required for NER)
 
 ```bash
-python -m spacy download en_core_web_trf
+python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.7.3/en_core_web_trf-3.7.3-py3-none-any.whl
 ```
 
 ### 3.3 Install Java (required for SWRL reasoning with Pellet)
